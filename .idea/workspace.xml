@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="3f59bfa4-5cf3-4412-a89f-e181a5c27139" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/css/main.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/css/main.less" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oef1/auteurs.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oef1/contact.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oef1/css/oef1.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oef1/dankwoord.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oef1/geschiedenis.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oef1/images/1.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oef1/images/2.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oef1/images/3.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oef1/images/4.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oef1/images/5.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oef1/images/6.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oef1/images/7.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oef1/images/8.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oef1/images/logo.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oef1/oef1.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oef2/css/oef2.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oef2/oef2.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oef3/css/oef3.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oef3/images/1.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oef3/oef3.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oef3/verwerk.html" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 8
+}]]></component>
+  <component name="ProjectId" id="37oFq2IPfBQBczeJAyWX80FsnqS" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "JavaScript Debug.main.html.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "C:/Users/david/Desktop/site",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-9c94529fcfe0-JavaScript-WS-252.26199.162" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="3f59bfa4-5cf3-4412-a89f-e181a5c27139" name="Changes" comment="" />
+      <created>1767561704007</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1767561704007</updated>
+      <workItem from="1767561705301" duration="463000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
