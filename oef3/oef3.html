@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Oef3</title>
+    <link href="css/oef3.css" rel="stylesheet">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta charset="utf-8">
+</head>
+<body>
+  <form action="verwerk.html" method="get">
+      <h3>Spel-sessie Wingspan</h3>
+      <img src="images/1.jpeg" alt="foto">
+
+<div class="for">
+      <label for="datum">Datum:</label>
+      <input type="date" id="datum" name="datum" required>
+
+      <label for="start">Start:</label>
+      <input type="number" id="start" name="start" min="0" max="23" required>
+
+      <label for="tijdsduur">Tijdsduur:</label>
+      <input type="number" id="tijdsduur" name="tijdsduur" min="1" max="12" required>
+
+      <label for="email">E-mail:</label>
+      <input type="email" id="email" name="email" required>
+      <label>Complexiteit:</label>
+      <label>
+          <input type="range" name="complexiteit" min="1" max="10">
+      </label>
+      <label>Geluk:</label>
+      <label>
+          <input type="range" name="geluk" min="1" max="10">
+      </label>
+      <label>Strategie:</label>
+      <label>
+          <input type="range" name="strategie" min="1" max="10">
+      </label>
+      <label for="beschrijving">Beschrijving:</label>
+      <textarea id="beschrijving" name="beschrijving" rows="5"></textarea>
+      <p>Aantal sterren:</p>
+      <label>
+          <input type="radio" name="sterren" value="1">
+      </label> ☆
+      <label>
+          <input type="radio" name="sterren" value="2">
+      </label> ☆☆
+      <label>
+          <input type="radio" name="sterren" value="3">
+      </label> ☆☆☆
+      <label>
+          <input type="radio" name="sterren" value="4">
+      </label> ☆☆☆☆
+      <label>
+          <input type="radio" name="sterren" value="5">
+      </label> ☆☆☆☆☆
+      <button type="submit">Bewaar</button>
+</div>
+  </form>
+
+</body>
+</html>

@@ -1,0 +1,152 @@
+/*  Naam: David Martens
+*/
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.al {
+    width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+header .search {
+    font-size: 30px;
+    border: 2px solid lightgrey;
+    border-radius: 10px;
+    padding: 5px 10px;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-top: 1px solid lightgrey;
+    border-bottom: 1px solid lightgrey;
+}
+
+header img {
+    width: 80px;
+    height: 80px;
+    background: lightgrey;
+    border: 3px solid grey;
+    border-radius: 15px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header .search {
+    font-size: 40px;
+}
+
+.spelletjes {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.spel {
+    width: 23%;
+    margin-right: 2%;
+    margin-bottom: 20px;
+}
+
+nav {
+    display: flex;
+    border-bottom: 2px solid lightgrey;
+}
+
+nav a {
+    padding: 10px;
+    margin-right: 10px;
+    text-decoration: none;
+    color: black;
+
+    border: 1px solid grey;
+    border-radius: 10px;
+}
+
+nav a:hover {
+    background-color: lightgrey;
+}
+
+.intro {
+    margin-bottom: 30px;
+}
+
+
+figure {
+    position: relative;
+    margin: 0;
+}
+
+figure img {
+    width: 100%;
+    border: 2px solid lightgrey;
+    border-radius: 15px;
+}
+
+.sterretjes {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background: white;
+    padding: 3px;
+    border-radius: 5px;
+}
+
+footer {
+    background-color: grey;
+    color: white;
+    text-align: center;
+    padding: 20px;
+
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+@media (max-width: 1200px) {
+
+    .al{
+        width: 100%;
+    }
+
+    .spel {
+        width: calc(50% - 20px);
+    }
+
+    nav a {
+        flex: 1;
+        text-align: center;
+    }
+}
+
+@media (max-width: 900px) {
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav a {
+        margin-bottom: 10px;
+        text-align: center;
+    }
+
+    footer {
+        display: none;
+    }
+
+    .spel {
+        width: 100%;
+    }
+}
